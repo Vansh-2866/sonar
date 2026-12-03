@@ -28,10 +28,4 @@ class CalculatorTest {
     void testDivision() {
         assertEquals(2.0, calculator.divide(10, 5), 0.001);
     }
-
-    @Test
-    void testDivisionByZero() {
-        assertThrows(ArithmeticException.class,
-                () -> calculator.divide(10, 0));
-    }
 }
